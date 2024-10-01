@@ -1,4 +1,4 @@
-# Portfólio Interativo com Geolocalização
+# Site Interativo com Geolocalização
 _Este projeto é um portfólio simples, criado somente para demonstrar uma das formas de utilizar APIs e criar um site interativo baseado na localização do usuário.
 Foi desenvolvido com HTML, CSS e JavaScript, que utiliza APIs, como a Geolocation API, para fornecer uma experiência personalizada com base na localização geográfica do usuário._
 ### Funcionalidades
