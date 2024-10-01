@@ -21,3 +21,8 @@ _**Geolocation API:** Utilizada para capturar a localização do usuário._
 
 ### Objetivo
 _**O objetivo deste projeto é demonstrar habilidades em desenvolvimento front-end por meio de um portfólio interativo simples, que destaque as capacidades técnicas por meio de uma experiência dinâmica e personalizada.**_
+
+# Exemplos de como esse sistema pode ser usado:
+![Captura de tela 2024-10-01 102652](https://github.com/user-attachments/assets/e30edf45-12e9-4f3f-a3a6-37be27a4909e)
+![Captura de tela 2024-10-01 103713](https://github.com/user-attachments/assets/3d020a99-6328-444b-af4b-c5e0cb996d86)
+![Captura de tela 2024-10-01 104508](https://github.com/user-attachments/assets/81fd86f0-1fdf-4980-9db9-e15e9f23288f)
